@@ -1,0 +1,9 @@
+# IG Publisher working directories and outputs
+output/
+temp/
+template/
+input-cache/
+fsh-generated/
+qa.*
+*.jar
+.DS_Store
