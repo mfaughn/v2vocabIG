@@ -7,3 +7,6 @@ fsh-generated/
 qa.*
 *.jar
 .DS_Store
+
+# Written by IG Publisher 3.x at the IG root on every build
+Requirements-fromNarrative.json

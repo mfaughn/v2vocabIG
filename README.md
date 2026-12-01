@@ -38,7 +38,7 @@ A full build takes about 18 minutes.
 
 ## Notes
 
-- The template is stock `fhir.base.template#current`, not the v2+ local
+- The template is stock `fhir2.base.template#current`, not the v2+ local
   template, whose segment and message navigation has no meaning here.
 - The seven `apply-*` parameters in `input/vocabulary.xml` are false on
   purpose: the resources carry THO's metadata, and the base template would
