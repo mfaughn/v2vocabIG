@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="v2-binding-realm"/>
+  <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-wg">
+    <valueCode value="v2"/>
+  </extension>
+  <url value="http://terminology.hl7.org/ValueSet/v2-binding-realm"/>
+  <version value="1.0.0"/>
+  <name value="V2BindingRealm"/>
+  <title value="V2 Binding Realm"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <date value="2026-12-09"/>
+  <publisher value="Health Level Seven International"/>
+  <contact>
+    <telecom>
+      <system value="url"/>
+      <value value="http://hl7.org"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="hq@HL7.org"/>
+    </telecom>
+  </contact>
+  <description value="All codes from the V2 Binding Realm code system. The binding realm Chapter 2C (Code Tables) of the HL7 Version 2 (V2) standard states for a V2 table. It says where, and how firmly, the values HL7 publishes for the table are meant to apply. It describes the V2 table as a whole, not the individual codes in it. Used by the extension ext-v2-binding-realm on the ValueSet that represents a V2 table."/>
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright &#xA9;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html"/>
+  <compose>
+    <include>
+      <system value="http://terminology.hl7.org/CodeSystem/v2-binding-realm"/>
+    </include>
+  </compose>
+</ValueSet>

@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<StructureDefinition xmlns="http://hl7.org/fhir">
+  <id value="ext-v2-where-used"/>
+  <url value="http://terminology.hl7.org/StructureDefinition/ext-v2-where-used"/>
+  <version value="1.0.0"/>
+  <name value="V2WhereUsed"/>
+  <title value="V2 Where Used"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <date value="2026-12-09"/>
+  <publisher value="Health Level Seven International"/>
+  <contact>
+    <telecom>
+      <system value="url"/>
+      <value value="http://hl7.org"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="hq@HL7.org"/>
+    </telecom>
+  </contact>
+  <description value="Where, in one version of the HL7 Version 2 (V2) standard, the V2 table this value set represents is used. Repeat the extension once per version. Each location is a field, such as PID-8, a component of a field, such as MSH-9.2, or a data type component, such as CX.3. A location may also give the URL of its page in the V2+ publication, when it has one; a location that exists only in a PDF version of the standard has no URL."/>
+  <fhirVersion value="5.0.0"/>
+  <kind value="complex-type"/>
+  <abstract value="false"/>
+  <context>
+    <type value="element"/>
+    <expression value="ValueSet"/>
+  </context>
+  <type value="Extension"/>
+  <baseDefinition value="http://hl7.org/fhir/StructureDefinition/Extension"/>
+  <derivation value="constraint"/>
+  <differential>
+    <element id="Extension">
+      <path value="Extension"/>
+      <short value="V2 Where Used"/>
+      <definition value="Where, in one version of the HL7 Version 2 (V2) standard, the V2 table this value set represents is used. Repeat the extension once per version. Each location is a field, such as PID-8, a component of a field, such as MSH-9.2, or a data type component, such as CX.3. A location may also give the URL of its page in the V2+ publication, when it has one; a location that exists only in a PDF version of the standard has no URL."/>
+      <max value="*"/>
+    </element>
+    <element id="Extension.extension:version">
+      <path value="Extension.extension"/>
+      <sliceName value="version"/>
+      <short value="The V2 version these locations are in"/>
+      <min value="1"/>
+      <max value="1"/>
+    </element>
+    <element id="Extension.extension:version.extension">
+      <path value="Extension.extension.extension"/>
+      <max value="0"/>
+    </element>
+    <element id="Extension.extension:version.url">
+      <path value="Extension.extension.url"/>
+      <fixedUri value="version"/>
+    </element>
+    <element id="Extension.extension:version.value[x]">
+      <path value="Extension.extension.value[x]"/>
+      <min value="1"/>
+      <type>
+        <code value="code"/>
+      </type>
+      <binding>
+        <strength value="required"/>
+        <valueSet value="http://terminology.hl7.org/ValueSet/v2-0104"/>
+      </binding>
+    </element>
+    <element id="Extension.extension:location">
+      <path value="Extension.extension"/>
+      <sliceName value="location"/>
+      <short value="One place the table is used in that version"/>
+      <min value="1"/>
+      <max value="*"/>
+    </element>
+    <element id="Extension.extension:location.extension:identifier">
+      <path value="Extension.extension.extension"/>
+      <sliceName value="identifier"/>
+      <short value="The field, field component or data type component, e.g. PID-8, MSH-9.2, CX.3"/>
+      <min value="1"/>
+      <max value="1"/>
+    </element>
+    <element id="Extension.extension:location.extension:identifier.extension">
+      <path value="Extension.extension.extension.extension"/>
+      <max value="0"/>
+    </element>
+    <element id="Extension.extension:location.extension:identifier.url">
+      <path value="Extension.extension.extension.url"/>
+      <fixedUri value="identifier"/>
+    </element>
+    <element id="Extension.extension:location.extension:identifier.value[x]">
+      <path value="Extension.extension.extension.value[x]"/>
+      <min value="1"/>
+      <type>
+        <code value="string"/>
+      </type>
+    </element>
+    <element id="Extension.extension:location.extension:link">
+      <path value="Extension.extension.extension"/>
+      <sliceName value="link"/>
+      <short value="The location&#39;s page in the V2+ publication, if it has one"/>
+      <min value="0"/>
+      <max value="1"/>
+    </element>
+    <element id="Extension.extension:location.extension:link.extension">
+      <path value="Extension.extension.extension.extension"/>
+      <max value="0"/>
+    </element>
+    <element id="Extension.extension:location.extension:link.url">
+      <path value="Extension.extension.extension.url"/>
+      <fixedUri value="link"/>
+    </element>
+    <element id="Extension.extension:location.extension:link.value[x]">
+      <path value="Extension.extension.extension.value[x]"/>
+      <min value="1"/>
+      <type>
+        <code value="url"/>
+      </type>
+    </element>
+    <element id="Extension.extension:location.url">
+      <path value="Extension.extension.url"/>
+      <fixedUri value="location"/>
+    </element>
+    <element id="Extension.extension:location.value[x]">
+      <path value="Extension.extension.value[x]"/>
+      <max value="0"/>
+    </element>
+    <element id="Extension.url">
+      <path value="Extension.url"/>
+      <fixedUri value="http://terminology.hl7.org/StructureDefinition/ext-v2-where-used"/>
+    </element>
+    <element id="Extension.value[x]">
+      <path value="Extension.value[x]"/>
+      <max value="0"/>
+    </element>
+  </differential>
+</StructureDefinition>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<StructureDefinition xmlns="http://hl7.org/fhir">
+  <id value="ext-v2-binding-realm"/>
+  <url value="http://terminology.hl7.org/StructureDefinition/ext-v2-binding-realm"/>
+  <version value="1.0.0"/>
+  <name value="V2BindingRealm"/>
+  <title value="V2 Binding Realm"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <date value="2026-12-09"/>
+  <publisher value="Health Level Seven International"/>
+  <contact>
+    <telecom>
+      <system value="url"/>
+      <value value="http://hl7.org"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="hq@HL7.org"/>
+    </telecom>
+  </contact>
+  <description value="The binding realm Chapter 2C (Code Tables) of the HL7 Version 2 (V2) standard states for the V2 table this value set represents: where, and how firmly, the published values apply."/>
+  <fhirVersion value="5.0.0"/>
+  <kind value="complex-type"/>
+  <abstract value="false"/>
+  <context>
+    <type value="element"/>
+    <expression value="ValueSet"/>
+  </context>
+  <type value="Extension"/>
+  <baseDefinition value="http://hl7.org/fhir/StructureDefinition/Extension"/>
+  <derivation value="constraint"/>
+  <differential>
+    <element id="Extension">
+      <path value="Extension"/>
+      <short value="V2 Binding Realm"/>
+      <definition value="The binding realm Chapter 2C (Code Tables) of the HL7 Version 2 (V2) standard states for the V2 table this value set represents: where, and how firmly, the published values apply."/>
+      <max value="1"/>
+    </element>
+    <element id="Extension.extension">
+      <path value="Extension.extension"/>
+      <max value="0"/>
+    </element>
+    <element id="Extension.url">
+      <path value="Extension.url"/>
+      <fixedUri value="http://terminology.hl7.org/StructureDefinition/ext-v2-binding-realm"/>
+    </element>
+    <element id="Extension.value[x]">
+      <path value="Extension.value[x]"/>
+      <min value="1"/>
+      <type>
+        <code value="code"/>
+      </type>
+      <binding>
+        <strength value="required"/>
+        <valueSet value="http://terminology.hl7.org/ValueSet/v2-binding-realm"/>
+      </binding>
+    </element>
+  </differential>
+</StructureDefinition>

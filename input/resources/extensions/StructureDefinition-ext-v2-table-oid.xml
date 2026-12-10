@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<StructureDefinition xmlns="http://hl7.org/fhir">
+  <id value="ext-v2-table-oid"/>
+  <url value="http://terminology.hl7.org/StructureDefinition/ext-v2-table-oid"/>
+  <version value="1.0.0"/>
+  <name value="V2TableOid"/>
+  <title value="V2 Table OID"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <date value="2026-12-09"/>
+  <publisher value="Health Level Seven International"/>
+  <contact>
+    <telecom>
+      <system value="url"/>
+      <value value="http://hl7.org"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="hq@HL7.org"/>
+    </telecom>
+  </contact>
+  <description value="The OID HL7 assigned to the HL7 Version 2 (V2) table this value set represents, for example 2.16.840.1.113883.12.1 for V2 table 0001. It identifies the V2 table itself. It is not the value set&#39;s own OID (ValueSet.identifier) or the OID of any code system the value set draws on."/>
+  <fhirVersion value="5.0.0"/>
+  <kind value="complex-type"/>
+  <abstract value="false"/>
+  <context>
+    <type value="element"/>
+    <expression value="ValueSet"/>
+  </context>
+  <type value="Extension"/>
+  <baseDefinition value="http://hl7.org/fhir/StructureDefinition/Extension"/>
+  <derivation value="constraint"/>
+  <differential>
+    <element id="Extension">
+      <path value="Extension"/>
+      <short value="V2 Table OID"/>
+      <definition value="The OID HL7 assigned to the HL7 Version 2 (V2) table this value set represents, for example 2.16.840.1.113883.12.1 for V2 table 0001. It identifies the V2 table itself. It is not the value set&#39;s own OID (ValueSet.identifier) or the OID of any code system the value set draws on."/>
+      <max value="1"/>
+    </element>
+    <element id="Extension.extension">
+      <path value="Extension.extension"/>
+      <max value="0"/>
+    </element>
+    <element id="Extension.url">
+      <path value="Extension.url"/>
+      <fixedUri value="http://terminology.hl7.org/StructureDefinition/ext-v2-table-oid"/>
+    </element>
+    <element id="Extension.value[x]">
+      <path value="Extension.value[x]"/>
+      <min value="1"/>
+      <type>
+        <code value="oid"/>
+      </type>
+    </element>
+  </differential>
+</StructureDefinition>

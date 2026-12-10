@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<StructureDefinition xmlns="http://hl7.org/fhir">
+  <id value="ext-concept-domain"/>
+  <url value="http://terminology.hl7.org/StructureDefinition/ext-concept-domain"/>
+  <version value="1.0.0"/>
+  <name value="ConceptDomain"/>
+  <title value="Concept Domain"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <date value="2026-12-09"/>
+  <publisher value="Health Level Seven International"/>
+  <contact>
+    <telecom>
+      <system value="url"/>
+      <value value="http://hl7.org"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="hq@HL7.org"/>
+    </telecom>
+  </contact>
+  <description value="A concept domain, from THO&#39;s conceptdomains code system, that this value set&#39;s codes belong to. A value set may belong to more than one concept domain, so the extension may repeat. Concept domains are not specific to HL7 Version 2."/>
+  <fhirVersion value="5.0.0"/>
+  <kind value="complex-type"/>
+  <abstract value="false"/>
+  <context>
+    <type value="element"/>
+    <expression value="ValueSet"/>
+  </context>
+  <type value="Extension"/>
+  <baseDefinition value="http://hl7.org/fhir/StructureDefinition/Extension"/>
+  <derivation value="constraint"/>
+  <differential>
+    <element id="Extension">
+      <path value="Extension"/>
+      <short value="Concept Domain"/>
+      <definition value="A concept domain, from THO&#39;s conceptdomains code system, that this value set&#39;s codes belong to. A value set may belong to more than one concept domain, so the extension may repeat. Concept domains are not specific to HL7 Version 2."/>
+      <max value="*"/>
+    </element>
+    <element id="Extension.extension">
+      <path value="Extension.extension"/>
+      <max value="0"/>
+    </element>
+    <element id="Extension.url">
+      <path value="Extension.url"/>
+      <fixedUri value="http://terminology.hl7.org/StructureDefinition/ext-concept-domain"/>
+    </element>
+    <element id="Extension.value[x]">
+      <path value="Extension.value[x]"/>
+      <min value="1"/>
+      <type>
+        <code value="Coding"/>
+      </type>
+    </element>
+    <element id="Extension.value[x].system">
+      <path value="Extension.value[x].system"/>
+      <min value="1"/>
+      <fixedUri value="http://terminology.hl7.org/CodeSystem/conceptdomains"/>
+    </element>
+  </differential>
+</StructureDefinition>
