@@ -31,26 +31,26 @@
   <concept>
     <code value="hl7"/>
     <display value="HL7 defined"/>
-    <definition value="HL7 defines and maintains the values, and publishes them in Chapter 2C of the V2 standard. An implementation uses these values. HL7 may deprecate individual values (Chapter 2, 2.7.3 j)."/>
+    <definition value="HL7 defines and maintains the values, and published them as part of the V2 standard. An implementation uses these values. HL7 may deprecate individual values."/>
   </concept>
   <concept>
     <code value="hl7-ext"/>
     <display value="HL7 defined, not in the V2 standard"/>
-    <definition value="The table is defined by HL7, but its values did not originate in the V2 standard and Chapter 2C does not print them: they are HL7 terminology from elsewhere, for example a code system or value set that another HL7 product family maintains in HL7 Terminology (THO). For governance and ownership such a table is no different from an HL7 defined table: HL7 defines and maintains its values. The &quot;-EXT&quot; says only that they come from outside the V2 standard. Chapter 2 allows an HL7 defined table to become one of these (2.7.2 f 3)."/>
+    <definition value="The table is defined by HL7, but its values did not originate in the V2 standard: they are HL7 terminology from elsewhere, e.g., HL7 FHIR or HL7 v3. For governance and ownership such a table is no different from an HL7 defined table: HL7 defines and maintains its values."/>
   </concept>
   <concept>
     <code value="user"/>
     <display value="User-defined"/>
-    <definition value="HL7 may publish suggested values, but a site may redefine them and use its own local values (Chapter 2, 2.10.6 a). Some user-defined tables have no suggested values at all."/>
+    <definition value="HL7 may publish suggested values, but a site may redefine them and use its own local values. Some user-defined tables have no suggested values at all."/>
   </concept>
   <concept>
     <code value="external"/>
     <display value="Externally defined"/>
-    <definition value="An organization other than HL7 defines and maintains the values. The V2 standard refers to that organization&#39;s code system rather than publishing the values itself (Chapter 2, 2.7.3 i: &quot;reference to external tables&quot;)."/>
+    <definition value="An organization other than HL7 defines and maintains the values. The v2 standard refers to that organization&#39;s code system rather than publishing the values itself."/>
   </concept>
   <concept>
     <code value="imported"/>
     <display value="Imported external"/>
-    <definition value="An organization other than HL7 defines the values, and the V2 standard prints a copy of them in Chapter 2C. HL7 does not deprecate entries in such a table (Chapter 2, 2.7.3 k); correcting a transcription error in it is a technical correction (2.7.6 c)."/>
+    <definition value="An organization other than HL7 defines, publishes, and owns the values and the v2 standard has included a copy of them."/>
   </concept>
 </CodeSystem>

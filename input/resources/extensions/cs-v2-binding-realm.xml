@@ -36,7 +36,7 @@
   <concept>
     <code value="representative"/>
     <display value="Representative"/>
-    <definition value="The published values are representative of what is used. A realm or an implementation may use other values that serve the same purpose."/>
+    <definition value="For those sets of codes that experience has shown to be widely implemented and generally suitable for use as published."/>
   </concept>
   <concept>
     <code value="example"/>
@@ -51,6 +51,6 @@
   <concept>
     <code value="unspecified"/>
     <display value="Unspecified"/>
-    <definition value="Chapter 2C states no binding realm for the table."/>
+    <definition value="HL7 v2 specifies no binding realm for the table."/>
   </concept>
 </CodeSystem>
